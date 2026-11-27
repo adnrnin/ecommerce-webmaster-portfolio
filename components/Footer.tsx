@@ -27,6 +27,9 @@ export const Footer: React.FC = () => {
 
           {/* Quick Nav */}
           <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400">
+            <a href="#growth-sprint" className="hover:text-emerald-400 transition-colors">
+              Growth Sprint
+            </a>
             <a href="#case-studies" className="hover:text-emerald-400 transition-colors">
               Case Studies
             </a>

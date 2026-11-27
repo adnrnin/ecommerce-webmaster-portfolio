@@ -1,6 +1,7 @@
 import React from "react";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
+import { GrowthSprint } from "@/components/GrowthSprint";
 import { CaseStudies } from "@/components/CaseStudies";
 import { TechStack } from "@/components/TechStack";
 import { PerformanceBento } from "@/components/PerformanceBento";
@@ -18,16 +19,19 @@ export default function HomePage() {
         {/* 1. Hero with Value Prop & KPI Stats Ticker */}
         <Hero />
 
-        {/* 2. Featured E-Commerce Case Studies with Procedural UI Mockups */}
+        {/* 2. Full-Stack Growth Sprint: High-Converting Landing Page & Funnel Setup */}
+        <GrowthSprint />
+
+        {/* 3. Featured E-Commerce Case Studies with Procedural UI Mockups */}
         <CaseStudies />
 
-        {/* 3. E-Commerce Architecture & Tech Stack Showcase */}
+        {/* 4. E-Commerce Architecture & Tech Stack Showcase */}
         <TechStack />
 
-        {/* 4. Performance Bento Grid */}
+        {/* 5. Performance Bento Grid */}
         <PerformanceBento />
 
-        {/* 5. Contact & Scoped Project Inquiry */}
+        {/* 6. Contact & Scoped Project Inquiry */}
         <ContactSection />
       </div>
 

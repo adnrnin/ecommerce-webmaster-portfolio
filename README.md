@@ -10,6 +10,7 @@ Deployed with 100% independent asset architecture (all mockups and visual dashbo
 
 - **Aesthetic**: Modern, high-end "Fintech / E-Commerce Studio" dark mode with a zinc/slate 950 foundation, glassmorphism (`backdrop-blur-md`), and emerald / electric indigo conversion accents.
 - **Hero & Live Telemetry**: Value proposition headline, sub-second speed pitch, dual CTAs, Lighthouse CI live audit telemetry, and an interactive KPI stats ticker ($10M+ GMV, 99.99% Uptime, Sub-95ms API Latency, 100/100 Core Web Vitals).
+- **Full-Stack Growth Sprint (Landing Page & Funnel Setup)**: 14-day rapid GTM sprint combining conversion copywriting structure, sub-second Next.js landing page design, bidirectional CRM lead pipelines, server-side CAPI/sGTM tracking, multi-armed bandit A/B testing, and an interactive Funnel ROI Lift Calculator.
 - **Featured Case Studies (Procedurally Generated CSS/SVG Mockups)**:
   1. **Aura Luxury Apparel**: Headless fashion storefront (+42% mobile conversion, 0.8s TTFB, zero cart-drop rate).
   2. **Apex Gear Marketplace**: Multi-vendor B2B/B2C marketplace (120k+ orders/mo, automated split-payouts, MedusaJS + Stripe Connect).

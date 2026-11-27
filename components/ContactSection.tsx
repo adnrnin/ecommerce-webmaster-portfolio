@@ -21,6 +21,7 @@ export const ContactSection: React.FC = () => {
   const [copiedWhatsapp, setCopiedWhatsapp] = useState(false);
 
   const availableScopes = [
+    "Full-Stack Growth Sprint",
     "Headless Migration",
     "Custom Storefront",
     "Payment Gateway Integration",

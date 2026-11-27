@@ -24,13 +24,22 @@
 - **Ключевой принцип**: **100% независимость от внешних изображений**. Все мокапы, графики, браузерные фреймы и превью продуктов сгенерированы процедурно на чистом CSS и inline SVG.
 
 ### Структура ключевых компонентов:
-- `components/Navbar.tsx`: Закрепленный блюр-навбар, пульсирующий бейдж доступности `🟢 Available for high-impact E-com projects`, ссылки и CTA-кнопка «Hire Me / Start Project».
+- `components/Navbar.tsx`: Закрепленный блюр-навбар, пульсирующий бейдж доступности `🟢 Available for high-impact E-com projects`, навигация (включая ссылку «Growth Sprint»), и CTA-кнопка «Hire Me / Start Project».
 - `components/Hero.tsx`: Главный оффер, телеметрия Lighthouse CI (100/100 Core Web Vitals, 0.8s TTFB), KPI-тикер ($10M+ GMV, 99.99% Uptime SLA).
+- `components/GrowthSprint.tsx`: Маркетинговые и инженерные услуги **«Full-Stack Growth Sprint: High-Converting Landing Page & Funnel Setup»** с интерактивными визуалами:
+  - 5 интерактивных пилларов деливераблий с переключателем (Copywriting, Landing Page Dev, Lead/CRM Sync, Conversion Pixels/CAPI, A/B Testing).
+  - Интерактивный компаратор копирайтинга (Generic vs. Engineered PAS/Hero-Proof-Action).
+  - Адаптивный фрейм лендинга с переключателем Desktop / Mobile и живыми метриками Core Web Vitals (100/100).
+  - Живой симулятор лид-формы с JSON-вебхуком и отправкой в CRM (HubSpot/Klaviyo).
+  - Архитектурная топографическая схема Dual CAPI / sGTM трекинга с оценкой качества Meta EMQ 9.6/10.
+  - Интерактивный ползунок сплит-тестирования трафика (A/B traffic split slider).
+  - Интерактивный калькулятор окупаемости воронки (Funnel ROI Lift Calculator) с динамическим расчетом прироста выручки на базе текущего трафика, конверсии и AOV.
+  - Таймлайн 14-дневного спринта запуска (Days 1–3 Research, Days 4–7 Build, Days 8–11 Tracking, Days 12–14 QA & Launch).
 - `components/CaseStudies.tsx` & `CaseStudyModal.tsx`: 4 подробных кейса с процедурными мокапами и полноэкранным модальным окном Deep Dive с технической архитектурой.
 - `components/TechStack.tsx`: Интерактивный переключатель 5 доменов (Frontend, Payments, Microservices, E-Com Platforms, Analytics & CRO).
 - `components/PerformanceBento.tsx`: Бенто-сетка инженерных решений (AVIF/WebP, Edge Middleware, Atomic CSS, Anti-Friction чекаут).
-- `components/ContactSection.tsx`: Мульти-выбор скоупа, инвестиционные тиры ($5k–$50k+), клиентская валидация, кнопки 1-click копирования (Email, Telegram, WhatsApp) и прямой переход в чат WhatsApp.
-- `components/Footer.tsx`: Иконка GitHub со ссылкой на `https://github.com/niallmuk/`, системный статус и копирайт Niall.M.
+- `components/ContactSection.tsx`: Мульти-выбор скоупа (включая «Full-Stack Growth Sprint»), инвестиционные тиры ($5k–$50k+), клиентская валидация, кнопки 1-click копирования (Email, Telegram, WhatsApp) и прямой переход в чат WhatsApp.
+- `components/Footer.tsx`: Иконка GitHub со ссылкой на `https://github.com/niallmuk/`, ссылки навигации («Growth Sprint»), системный статус и копирайт Niall.M.
 - `components/DemoHeader.tsx`: Фиксированная шапка для Live Demo страниц со ссылкой возврата в портфолио, спецификациями и кнопкой перехода в репозиторий проекта.
 
 ---

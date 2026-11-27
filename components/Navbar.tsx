@@ -16,6 +16,7 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
+    { label: "Growth Sprint", href: "#growth-sprint" },
     { label: "Case Studies", href: "#case-studies" },
     { label: "Architecture & Stack", href: "#stack" },
     { label: "Performance", href: "#performance" },
