@@ -3,6 +3,8 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { GrowthSprint } from "@/components/GrowthSprint";
 import { CaseStudies } from "@/components/CaseStudies";
+import { DigitalProducts } from "@/components/DigitalProducts";
+import { FixedScopeServices } from "@/components/FixedScopeServices";
 import { TechStack } from "@/components/TechStack";
 import { PerformanceBento } from "@/components/PerformanceBento";
 import { ContactSection } from "@/components/ContactSection";
@@ -25,7 +27,13 @@ export default function HomePage() {
         {/* 3. Featured E-Commerce Case Studies with Procedural UI Mockups */}
         <CaseStudies />
 
-        {/* 4. E-Commerce Architecture & Tech Stack Showcase */}
+        {/* 4. Production Digital Products & Engines */}
+        <DigitalProducts />
+
+        {/* 5. Fixed-Scope Engineering Services */}
+        <FixedScopeServices />
+
+        {/* 6. E-Commerce Architecture & Tech Stack Showcase */}
         <TechStack />
 
         {/* 5. Performance Bento Grid */}

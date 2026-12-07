@@ -31,4 +31,7 @@ yarn-error.log*
 # nested standalone repositories
 Niall Git/
 
+# paid Contra digital product release packages (never commit)
+contra-release-packages/
+
 

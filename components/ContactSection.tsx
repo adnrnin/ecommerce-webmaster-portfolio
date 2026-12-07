@@ -87,6 +87,7 @@ export const ContactSection: React.FC = () => {
 
   return (
     <section id="contact" className="py-24 bg-[#080b11] relative">
+      <div id="inquiry" className="scroll-mt-24" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Left Column: Direct Contact & Guarantees */}
