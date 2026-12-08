@@ -82,8 +82,8 @@ export const DigitalProducts: React.FC = () => {
                         {product.terminalCommand}
                       </span>
                     </div>
-                    <span className="shrink-0 font-mono text-xs font-extrabold px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/40 text-emerald-400">
-                      {product.price}
+                    <span className="shrink-0 font-mono text-[11px] font-extrabold px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/40 text-emerald-400">
+                      COMMERCIAL
                     </span>
                   </div>
 
@@ -130,7 +130,7 @@ export const DigitalProducts: React.FC = () => {
                       rel="noopener noreferrer"
                       className="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs shadow-glow-emerald hover:shadow-glow-emerald-lg transition-all"
                     >
-                      <span>{`Buy Now • ${product.price} →`}</span>
+                      <span>Buy on Contra →</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </a>
 
@@ -229,7 +229,7 @@ export const DigitalProducts: React.FC = () => {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs shadow-glow-emerald transition-all"
               >
-                <span>{`Buy Now • ${inspectedProduct.price} →`}</span>
+                <span>Get License on Contra →</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>

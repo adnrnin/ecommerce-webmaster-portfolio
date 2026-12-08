@@ -48,8 +48,8 @@ export const FixedScopeServices: React.FC = () => {
                     <span>{service.timeline}</span>
                   </span>
 
-                  <span className="font-mono text-base font-extrabold px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-400">
-                    {service.price}
+                  <span className="font-mono text-xs font-extrabold px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-400">
+                    FIXED-SCOPE
                   </span>
                 </div>
 

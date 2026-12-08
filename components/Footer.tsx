@@ -36,6 +36,9 @@ export const Footer: React.FC = () => {
             <a href="#products" className="hover:text-emerald-400 transition-colors">
               Products
             </a>
+            <a href="#type-foundry" className="hover:text-emerald-400 transition-colors">
+              Type Foundry
+            </a>
             <a href="#services" className="hover:text-emerald-400 transition-colors">
               Services
             </a>

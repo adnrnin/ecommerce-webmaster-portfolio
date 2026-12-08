@@ -19,6 +19,7 @@ export const Navbar: React.FC = () => {
     { label: "Growth Sprint", href: "#growth-sprint" },
     { label: "Case Studies", href: "#case-studies" },
     { label: "Products", href: "#products" },
+    { label: "Type Foundry", href: "#type-foundry" },
     { label: "Services", href: "#services" },
     { label: "Architecture & Stack", href: "#stack" },
     { label: "Performance", href: "#performance" },

@@ -88,3 +88,77 @@ body {
     background-position: 200% 50%;
   }
 }
+
+/* Niall.M Type Foundry @font-face declarations */
+@font-face {
+  font-family: "Vanguard Sans";
+  src: url("/fonts/VanguardSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Naxos Mono";
+  src: url("/fonts/NaxosMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Atelier Stencil";
+  src: url("/fonts/AtelierStencil-Display.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quantum Grid";
+  src: url("/fonts/QuantumGrid-Display.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bedford Brutal";
+  src: url("/fonts/BedfordBrutal-Heavy.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-specimen-vanguard {
+  font-family: "Vanguard Sans", "Inter", system-ui, -apple-system, sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.font-specimen-naxos {
+  font-family: "Naxos Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.font-specimen-atelier {
+  font-family: "Atelier Stencil", "Didot", "Bodoni MT", "Times New Roman", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.font-specimen-quantum {
+  font-family: "Quantum Grid", "Eurostile", "Bank Gothic", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.font-specimen-bedford {
+  font-family: "Bedford Brutal", "Impact", "Arial Narrow", "Helvetica Condensed", sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}

@@ -11,8 +11,6 @@ export interface ContraProduct {
     | "saasDashboardStarter"
     | "medusaMarketplaceCore";
   title: string;
-  price: string;
-  priceNumeric: number;
   contraUrl: string;
   terminalCommand: string;
   summary: string;
@@ -30,7 +28,6 @@ export interface ContraService {
     | "headlessStorefrontService"
     | "saasMvpService";
   title: string;
-  price: string;
   timeline: string;
   contraUrl: string;
   summary: string;
@@ -41,8 +38,6 @@ export const CONTRA_PRODUCTS: Record<ContraProduct["id"], ContraProduct> = {
   gtmCapiSuite: {
     id: "gtmCapiSuite",
     title: "Enterprise Server-Side GTM & Multi-Platform CAPI Attribution",
-    price: "$440",
-    priceNumeric: 440,
     contraUrl:
       "https://contra.com/products/Qukdj4Oh-enterprise-server-side-gtm-and-multi-platform-capi-attribution",
     terminalCommand: "sgtm-docker → Meta CAPI + GA4 (0% Signal Loss)",
@@ -95,8 +90,6 @@ export const CONTRA_PRODUCTS: Record<ContraProduct["id"], ContraProduct> = {
   quantumFraudEngine: {
     id: "quantumFraudEngine",
     title: "Quantum Edge Fraud Shield & Stripe Radar Pre-Scoring Engine",
-    price: "$490",
-    priceNumeric: 490,
     contraUrl:
       "https://contra.com/products/xWrLfQGn-quantum-edge-fraud-shield-and-stripe-radar-pre-scoring-engine",
     terminalCommand: "worker.ts → riskScore: 12/100 (68ms Edge Eval)",
@@ -153,8 +146,6 @@ export const CONTRA_PRODUCTS: Record<ContraProduct["id"], ContraProduct> = {
   dtcSubscriptionEngine: {
     id: "dtcSubscriptionEngine",
     title: "DTC Subscription & Smart Dunning Engine (Stripe Billing v3)",
-    price: "$690",
-    priceNumeric: 690,
     contraUrl:
       "https://contra.com/products/ZMRBLqHs-dtc-subscription-and-smart-dunning-engine-stripe-billing-v3",
     terminalCommand: "dunning-worker → +62% Failed Rebill Recovery",
@@ -207,8 +198,6 @@ export const CONTRA_PRODUCTS: Record<ContraProduct["id"], ContraProduct> = {
   saasDashboardStarter: {
     id: "saasDashboardStarter",
     title: "Full-Cycle SaaS & Real-Time BI Analytics Dashboard Starter",
-    price: "$790",
-    priceNumeric: 790,
     contraUrl:
       "https://contra.com/products/EM4cruj2-full-cycle-saa-s-and-real-time-bi-analytics-dashboard-starter",
     terminalCommand: "monorepo → Multi-Tenant RBAC + Stripe Billing",
@@ -261,8 +250,6 @@ export const CONTRA_PRODUCTS: Record<ContraProduct["id"], ContraProduct> = {
   medusaMarketplaceCore: {
     id: "medusaMarketplaceCore",
     title: "Multi-Vendor Marketplace Core (MedusaJS & Stripe Connect)",
-    price: "$890",
-    priceNumeric: 890,
     contraUrl:
       "https://contra.com/products/VYwQAQd6-multi-vendor-marketplace-core-medusa-js-and-stripe-connect",
     terminalCommand: "redis-mutex → 0 Stock Collisions • Split Ledger",
@@ -330,7 +317,6 @@ export const CONTRA_SERVICES: Record<ContraService["id"], ContraService> = {
   growthSprint: {
     id: "growthSprint",
     title: "Full-Stack Growth Sprint: High-Converting Landing Page & Funnel",
-    price: "$1,490",
     timeline: "1–2 WEEKS",
     // REPLACE WITH DIRECT CONTRA SERVICE URL
     contraUrl: "https://contra.com/nial_miller_yvoqidcv",
@@ -346,7 +332,6 @@ export const CONTRA_SERVICES: Record<ContraService["id"], ContraService> = {
   edgeFraudService: {
     id: "edgeFraudService",
     title: "Global Checkout & Edge Fraud Defense (Stripe + Cloudflare)",
-    price: "$4,500",
     timeline: "2–3 WEEKS",
     // REPLACE WITH DIRECT CONTRA SERVICE URL
     contraUrl: "https://contra.com/nial_miller_yvoqidcv",
@@ -362,7 +347,6 @@ export const CONTRA_SERVICES: Record<ContraService["id"], ContraService> = {
   headlessStorefrontService: {
     id: "headlessStorefrontService",
     title: "Sub-Second Headless E-Commerce Storefront (Next.js & Shopify)",
-    price: "$6,500",
     timeline: "3–4 WEEKS",
     // REPLACE WITH DIRECT CONTRA SERVICE URL
     contraUrl: "https://contra.com/nial_miller_yvoqidcv",
@@ -378,7 +362,6 @@ export const CONTRA_SERVICES: Record<ContraService["id"], ContraService> = {
   saasMvpService: {
     id: "saasMvpService",
     title: "Full-Cycle SaaS Product Design & Full-Stack Web App MVP",
-    price: "$8,500",
     timeline: "4–6 WEEKS",
     // REPLACE WITH DIRECT CONTRA SERVICE URL
     contraUrl: "https://contra.com/nial_miller_yvoqidcv",
@@ -398,4 +381,71 @@ export const CONTRA_SERVICES_LIST: ContraService[] = [
   CONTRA_SERVICES.edgeFraudService,
   CONTRA_SERVICES.headlessStorefrontService,
   CONTRA_SERVICES.saasMvpService,
+];
+
+export const CONTRA_TYPE_FOUNDRY = {
+  bundle:
+    "https://contra.com/products/8kYXFADn-niallm-type-foundry-bundle-5-commercial-display-and-ui-fonts",
+  vanguardSans:
+    "https://contra.com/products/89kud3C5-vanguard-sans-architectural-geometric-tech-display-font",
+  naxosMono:
+    "https://contra.com/products/OWJ6qsVJ-naxos-mono-developer-and-ui-monospace-typeface-otfwoff2",
+  atelierStencil:
+    "https://contra.com/products/U7FlF8l1-atelier-stencil-high-contrast-luxury-editorial-font",
+  quantumGrid:
+    "https://contra.com/products/dM99m8Wt-quantum-grid-modular-cyber-matrix-display-typeface",
+  bedfordBrutal:
+    "https://contra.com/products/JqEB3wAE-bedford-brutal-heavy-neo-brutalist-condensed-display-font",
+} as const;
+
+export interface TypeFoundryFont {
+  id: "vanguardSans" | "naxosMono" | "atelierStencil" | "quantumGrid" | "bedfordBrutal";
+  name: string;
+  subtitle: string;
+  woff2File: string;
+  specimenClass: string;
+  contraUrl: string;
+}
+
+export const TYPE_FOUNDRY_FONTS: TypeFoundryFont[] = [
+  {
+    id: "vanguardSans",
+    name: "Vanguard Sans",
+    subtitle: "Architectural Geometric Tech Display",
+    woff2File: "VanguardSans-Bold.woff2",
+    specimenClass: "font-specimen-vanguard",
+    contraUrl: CONTRA_TYPE_FOUNDRY.vanguardSans,
+  },
+  {
+    id: "naxosMono",
+    name: "Naxos Mono",
+    subtitle: "Developer & UI Fixed-Width Monospace",
+    woff2File: "NaxosMono-Regular.woff2",
+    specimenClass: "font-specimen-naxos",
+    contraUrl: CONTRA_TYPE_FOUNDRY.naxosMono,
+  },
+  {
+    id: "atelierStencil",
+    name: "Atelier Stencil",
+    subtitle: "High-Contrast Luxury Editorial Stencil",
+    woff2File: "AtelierStencil-Display.woff2",
+    specimenClass: "font-specimen-atelier",
+    contraUrl: CONTRA_TYPE_FOUNDRY.atelierStencil,
+  },
+  {
+    id: "quantumGrid",
+    name: "Quantum Grid",
+    subtitle: "Modular Cyber-Matrix Chamfered Display",
+    woff2File: "QuantumGrid-Display.woff2",
+    specimenClass: "font-specimen-quantum",
+    contraUrl: CONTRA_TYPE_FOUNDRY.quantumGrid,
+  },
+  {
+    id: "bedfordBrutal",
+    name: "Bedford Brutal",
+    subtitle: "Heavy Industrial Neo-Brutalist Condensed",
+    woff2File: "BedfordBrutal-Heavy.woff2",
+    specimenClass: "font-specimen-bedford",
+    contraUrl: CONTRA_TYPE_FOUNDRY.bedfordBrutal,
+  },
 ];
